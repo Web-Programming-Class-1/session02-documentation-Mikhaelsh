@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f7f9fc;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 800px;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+      color: #1e2a38;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 1.05rem;
+      margin-bottom: 20px;
+    }
+
+    .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin: 20px 0;
+      transition: transform 0.4s ease;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    .profile-img:hover {
+      transform: scale(1.1) rotate(3deg);
+    }
+
+    .section {
+      margin-top: 30px;
+      text-align: left;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+      animation-timeline: view();
+      animation-range: entry 0% cover 40%;
+    }
+
+    .section h2 {
+      font-size: 1.4rem;
+      color: #2b3a4a;
+      margin-bottom: 10px;
+      border-left: 4px solid #4a90e2;
+      padding-left: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #666;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Mikhael Setya Herlambang | CS Undergraduate</h1>
+    <img src="assets/profile.jpg" alt="Profile Picture" class="profile-img">
+    <p>
+      Hi, I’m Mikhael Setya Herlambang! I’m passionate about building efficient, user-friendly, 
+      and impactful software solutions. My journey into software engineering began 
+      with curiosity about how technology works, and it has grown into a career 
+      where I continuously explore, learn, and create.
+    </p>
+
+    <div class="section">
+      <h2>Background & Experience</h2>
+      <p>
+        I have a background in computer science and have worked on projects 
+        ranging from web applications to systems programming. My experience 
+        includes open-source contributions, and academic projects 
+        that strengthened both my technical and teamwork skills.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>Languages: Java, C, Python, JavaScript, PHP</li>
+        <li>Frameworks & Tools: Laravel, Git</li>
+        <li>Concepts: OOP, Databases, Cloud Computing</li>
+      </ul>
+    </div>
+
+    <div class="section">
+  <h2>Personal Passions</h2>
+  <p>
+    Outside of coding, I enjoy doing competitive gaming. It hones
+    my critical thinking and decision as they're crucially
+    needed to achieve progress.
+  </p>
+
+  <div class="passion-gallery">
+    <div class="passion-item">
+        <p>Peaked at Diamond in Apex</p>
+      <img src="assets/passion1.png" alt="Apex">
+    </div>
+    <div class="passion-item">
+      <p>Peaked at 29k in Osu</p>
+      <img src="assets/passion 2.png" alt="Osu">
+    </div>
+  </div>
+</div>
+
+
+    <div class="footer">
+      © 2025 Mikhael Setya Herlambang – All Rights Reserved
+    </div>
+  </div>
+</body>
+</html>
